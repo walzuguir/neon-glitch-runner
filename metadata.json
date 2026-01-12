@@ -1,0 +1,8 @@
+{
+  "name": "Neon Glitch Runner",
+  "description": "A high-octane, side-scrolling infinite runner featuring neon aesthetics, glitch effects, progressive difficulty, and invisibility power-ups. Includes local high scores and Gemini-powered mission flavor text.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
